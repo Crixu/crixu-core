@@ -1,0 +1,98 @@
+.crixu-potd-kicker {
+  font-family: 'Caveat', cursive;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #b45309;
+  margin: 0;
+}
+
+.crixu-potd-answer {
+  margin-top: 0;
+}
+
+.crixu-ai-panel {
+  margin-top: 24px;
+  padding-top: 12px;
+  box-shadow: inset 0 1px 0 rgba(66, 32, 6, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.crixu-ai-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.crixu-ai-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #78350f;
+  text-transform: uppercase;
+}
+
+.crixu-fmt-group {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.crixu-fmt-btn,
+.crixu-act-btn {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 20px;
+  padding: 2px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(66, 32, 6, 0.28);
+  background: rgba(255, 255, 255, 0.72);
+  color: #291802;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.crixu-fmt-btn.is-active,
+.crixu-act-btn.is-primary {
+  background: #291802;
+  color: #fef08a;
+  border-color: #291802;
+}
+
+.crixu-ai-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.crixu-ai-status {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  line-height: 24px;
+  color: #92400e;
+  margin: 0;
+  min-height: 24px;
+}
+
+.crixu-ap-hint {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  line-height: 24px;
+  color: #78350f;
+  margin: 0;
+}
+
+.crixu-ap-hint code {
+  background: rgba(255, 255, 255, 0.55);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
